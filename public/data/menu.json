@@ -1,0 +1,318 @@
+[
+  {
+    "id": "classic-cheeseburger",
+    "category": "Burgers",
+    "name": "Classic Cheeseburger",
+    "price": 165,
+    "price_tbd": false,
+    "description": "Beef patty, melted cheese, lettuce, tomato, caramelized onions, pickles, signature sauce. Toasted homemade brioche bun, served with free fries.",
+    "image": "images/menu/classic-cheeseburger.webp"
+  },
+  {
+    "id": "garlic-chicken-burger",
+    "category": "Burgers",
+    "name": "Garlic Chicken Burger",
+    "price": 175,
+    "price_tbd": false,
+    "description": "Crispy chicken fillet topped with garlic and signature sauce, melted cheddar, crisp lettuce, caramelized onions. Toasted homemade brioche bun, served with free fries.",
+    "image": "images/menu/garlic-chicken-burger.webp"
+  },
+  {
+    "id": "chicken-spinach-burger",
+    "category": "Burgers",
+    "name": "Chicken Spinach Burger",
+    "price": 185,
+    "price_tbd": false,
+    "description": "Crispy chicken fillet with signature sauce, melted cheddar, creamy garlic spinach, crisp lettuce. Toasted homemade brioche bun, served with free fries.",
+    "image": "images/menu/chicken-spinach-burger.webp"
+  },
+  {
+    "id": "hot-honey-chicken-burger",
+    "category": "Burgers",
+    "name": "Hot Honey Chicken Burger",
+    "price": 185,
+    "price_tbd": false,
+    "description": "Crispy chicken fillet glazed with hot honey, caramelized onions, lettuce, signature sauce. Toasted homemade brioche bun, served with free fries.",
+    "image": "images/menu/hot-honey-chicken-burger.webp"
+  },
+  {
+    "id": "double-cheeseburger",
+    "category": "Burgers",
+    "name": "Double Cheeseburger",
+    "price": 200,
+    "price_tbd": false,
+    "description": "Two beef patties with lettuce, caramelized onions, pickles, signature sauce. Toasted homemade brioche bun, served with free fries.",
+    "image": "images/menu/double-cheeseburger.webp"
+  },
+  {
+    "id": "bacon-egg-cheeseburger",
+    "category": "Burgers",
+    "name": "Bacon & Egg Cheeseburger",
+    "price": 200,
+    "price_tbd": false,
+    "description": "Beef patty, melted cheese, crispy bacon, sunny-side-up egg, lettuce, tomato, onions, pickles. Toasted homemade brioche bun, served with free fries.",
+    "image": "images/menu/bacon-egg-cheeseburger.webp"
+  },
+  {
+    "id": "flavored-fries",
+    "category": "Munchies & Salads",
+    "name": "Flavored Fries",
+    "price": 60,
+    "price_tbd": false,
+    "description": "Golden fries with your choice of flavor."
+  },
+  {
+    "id": "grilled-cheese-sriracha",
+    "category": "Munchies & Salads",
+    "name": "Grilled Cheese Sriracha",
+    "price": 85,
+    "price_tbd": false,
+    "description": "Toasted grilled cheese sandwich with a sriracha kick."
+  },
+  {
+    "id": "mojo-bites",
+    "category": "Munchies & Salads",
+    "name": "Mojo Bites",
+    "price": 85,
+    "price_tbd": false,
+    "description": "Crispy seasoned potato bites."
+  },
+  {
+    "id": "grilled-cheese-egg",
+    "category": "Munchies & Salads",
+    "name": "Grilled Cheese & Egg",
+    "price": 89,
+    "price_tbd": false,
+    "description": "Toasted bread layered with melted cheese and fluffy egg.",
+    "image": "images/menu/grilled-cheese-egg.webp"
+  },
+  {
+    "id": "double-cheese-tuna",
+    "category": "Munchies & Salads",
+    "name": "Double-Cheese Tuna",
+    "price": 99,
+    "price_tbd": false,
+    "description": "Tuna and double cheese in a toasted sandwich."
+  },
+  {
+    "id": "ham-cheese-egg",
+    "category": "Munchies & Salads",
+    "name": "Ham & Cheese w/ Egg",
+    "price": 99,
+    "price_tbd": false,
+    "description": "Ham, cheese and egg in a toasted sandwich."
+  },
+  {
+    "id": "chicken-fingers",
+    "category": "Munchies & Salads",
+    "name": "Chicken Fingers",
+    "price": 99,
+    "price_tbd": false,
+    "description": "Crispy fried chicken strips."
+  },
+  {
+    "id": "meaty-nachos",
+    "category": "Munchies & Salads",
+    "name": "Meaty Nachos",
+    "price": 115,
+    "price_tbd": false,
+    "description": "Crunchy nachos topped with meat and cheese."
+  },
+  {
+    "id": "chic-n-fries",
+    "category": "Munchies & Salads",
+    "name": "Chic N' Fries Platter",
+    "price": 120,
+    "price_tbd": false,
+    "description": "Crispy chicken bites served over seasoned fries."
+  },
+  {
+    "id": "papas-chicken-salad",
+    "category": "Munchies & Salads",
+    "name": "Papa's Chicken Salad",
+    "price": 135,
+    "price_tbd": false,
+    "description": "Fresh salad topped with chicken."
+  },
+  {
+    "id": "nachofries-overload",
+    "category": "Munchies & Salads",
+    "name": "Nachofries Overload",
+    "price": 140,
+    "price_tbd": false,
+    "description": "Crunchy nachos and golden fries loaded with savory toppings and cheese sauce.",
+    "image": "images/menu/nachofries-overload.webp"
+  },
+  {
+    "id": "mixed-seafood-salad",
+    "category": "Munchies & Salads",
+    "name": "Mixed Seafood Salad",
+    "price": 160,
+    "price_tbd": false,
+    "description": "Fresh salad with mixed seafood."
+  },
+  {
+    "id": "cheesy-tuna-toastie",
+    "category": "Waffles & Mains",
+    "name": "Cheesy Tuna Toastie",
+    "price": 99,
+    "price_tbd": false,
+    "description": "From the Waffle Series: a cheesy tuna toastie."
+  },
+  {
+    "id": "nuts-ramen",
+    "category": "Waffles & Mains",
+    "name": "Nuts Ramen",
+    "price": null,
+    "price_tbd": true,
+    "description": "Rich, savory house ramen bowl topped with egg and greens."
+  },
+  {
+    "id": "fish-and-chips",
+    "category": "Waffles & Mains",
+    "name": "Fish & Chips",
+    "price": null,
+    "price_tbd": true,
+    "description": "Ask the counter for today's price and options."
+  },
+  {
+    "id": "rice-meals",
+    "category": "Waffles & Mains",
+    "name": "Rice Meals",
+    "price": null,
+    "price_tbd": true,
+    "description": "Ask the counter for today's price and options."
+  },
+  {
+    "id": "wraps",
+    "category": "Waffles & Mains",
+    "name": "Wraps",
+    "price": null,
+    "price_tbd": true,
+    "description": "Ask the counter for today's price and options."
+  },
+  {
+    "id": "quesadillas",
+    "category": "Waffles & Mains",
+    "name": "Quesadillas",
+    "price": null,
+    "price_tbd": true,
+    "description": "Ask the counter for today's price and options."
+  },
+  {
+    "id": "hungarian-sausage",
+    "category": "Waffles & Mains",
+    "name": "Hungarian Sausage",
+    "price": null,
+    "price_tbd": true,
+    "description": "Ask the counter for today's price and options."
+  },
+  {
+    "id": "nomads-classic-latte",
+    "category": "Coffee & Drinks",
+    "name": "Nomads Classic Latte",
+    "price": 80,
+    "price_tbd": false,
+    "description": "Hot espresso latte, the house classic.",
+    "image": "images/menu/nomads-classic-latte.webp"
+  },
+  {
+    "id": "salted-caramel-latte",
+    "category": "Coffee & Drinks",
+    "name": "Salted Caramel Latte",
+    "price": 85,
+    "price_tbd": false,
+    "description": "Hot latte with salted caramel.",
+    "image": "images/menu/salted-caramel-latte.webp"
+  },
+  {
+    "id": "ube-cream",
+    "category": "Coffee & Drinks",
+    "name": "Ube Cream",
+    "price": 80,
+    "price_tbd": false,
+    "description": "Iced milk-based purple yam signature drink. Espresso and oat milk add-ons available.",
+    "image": "images/menu/ube-cream.webp"
+  },
+  {
+    "id": "dulce-de-leche-iced-coffee",
+    "category": "Coffee & Drinks",
+    "name": "Dulce de Leche Iced Coffee",
+    "price": "₱80–₱140",
+    "price_tbd": false,
+    "description": "Iced coffee with dulce de leche. Oat milk and espresso add-ons available.",
+    "image": "images/menu/dulce-de-leche-iced-coffee.webp"
+  },
+  {
+    "id": "spanish-latte",
+    "category": "Coffee & Drinks",
+    "name": "Spanish Latte",
+    "price": "₱80–₱140",
+    "price_tbd": false,
+    "description": "Sweet, creamy espresso latte. Oat milk and espresso add-ons available.",
+    "image": "images/menu/spanish-latte.webp"
+  },
+  {
+    "id": "blueberries-cream-frappe",
+    "category": "Coffee & Drinks",
+    "name": "Blueberries & Cream Frappé",
+    "price": 125,
+    "price_tbd": false,
+    "description": "Blended creamy blueberry ice drink topped with whipped cream.",
+    "image": "images/menu/blueberries-cream-frappe.webp"
+  },
+  {
+    "id": "strawberries-cream-frappe",
+    "category": "Coffee & Drinks",
+    "name": "Strawberries & Cream Frappé",
+    "price": 125,
+    "price_tbd": false,
+    "description": "Blended sweet strawberry cream frappé topped with whipped cream.",
+    "image": "images/menu/strawberries-cream-frappe.webp"
+  },
+  {
+    "id": "bappy-cloud-cake",
+    "category": "Pastries & Desserts",
+    "name": "Bappy Co. Cloud Cake (Bolo Nuvem)",
+    "price": 150,
+    "price_tbd": false,
+    "description": "Soft, airy cloud cake slice by @itsbappyco.",
+    "image": "images/menu/bappy-cloud-cake.webp"
+  },
+  {
+    "id": "carrot-cake-cheesecake",
+    "category": "Pastries & Desserts",
+    "name": "Carrot Cake Cheesecake",
+    "price": null,
+    "price_tbd": true,
+    "description": "By Bappy Co. Ask the counter for today's price and options.",
+    "image": "images/menu/carrot-cake-cheesecake.webp"
+  },
+  {
+    "id": "dreamy-chocolate-cake",
+    "category": "Pastries & Desserts",
+    "name": "Dreamy Chocolate Cake (DCC)",
+    "price": null,
+    "price_tbd": true,
+    "description": "Rich, moist dark chocolate layered cake.",
+    "image": "images/menu/dreamy-chocolate-cake.webp"
+  },
+  {
+    "id": "tiramisu",
+    "category": "Pastries & Desserts",
+    "name": "Tiramisu",
+    "price": null,
+    "price_tbd": true,
+    "description": "Ask the counter for today's price and options.",
+    "image": "images/menu/tiramisu.webp"
+  },
+  {
+    "id": "midnight-cookies",
+    "category": "Pastries & Desserts",
+    "name": "Midnight Cookies",
+    "price": null,
+    "price_tbd": true,
+    "description": "Ask the counter for today's price and options.",
+    "image": "images/menu/midnight-cookies.webp"
+  }
+]
