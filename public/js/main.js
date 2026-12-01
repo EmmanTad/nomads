@@ -29,10 +29,10 @@
   }
 
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const FOOD = ['Burgers', 'Munchies & Salads', 'Waffles & Mains'];
+  const NON_FOOD = ['Coffee & Drinks', 'Pastries & Desserts'];
   const PRICES = [['all', 'All'], ['u100', 'Under ₱100'], ['m', '₱100–₱150'], ['o150', 'Over ₱150'], ['ask', 'Ask in-store']];
   let menu = [];
-  const st = { q: '', cats: new Set(), price: 'all', photo: false, sort: 'featured' };
+  const st = { q: '', cats: new Set(), price: 'all', photo: false, best: false, sort: 'featured' };
   const $ = (id) => document.getElementById(id);
   const minPrice = (i) => {
     if (typeof i.price === 'number') return i.price;
@@ -46,6 +46,7 @@
     if (st.q && !(i.name + ' ' + i.category + ' ' + (i.description || '')).toLowerCase().includes(st.q)) return false;
     if (st.cats.size && !st.cats.has(i.category)) return false;
     if (st.photo && !i.image) return false;
+    if (st.best && i.tag !== 'Best Seller') return false;
     if (st.price === 'ask') return p === null;
     if (st.price === 'u100') return p !== null && p < 100;
     if (st.price === 'm') return p !== null && p >= 100 && p <= 150;
@@ -69,8 +70,8 @@
     $('count').textContent = items.length + (items.length === 1 ? ' item found' : ' items found');
     $('menu-grid').innerHTML = items.length ? items.map((i) => {
       const thumb = i.image ? `<div class="thumb"><img src="${esc(i.image)}" alt="${esc(i.name)}" loading="lazy" onerror="this.parentNode.remove()"></div>` : '';
-      const fee = FOOD.includes(i.category) ? '+\u20B115 fee' : 'Available';
-      return `<article class="mcard">${thumb}<div class="mbody"><p class="label mono">NOMADS &middot; ${esc(i.category)}</p><h3>${esc(i.name)}</h3><p class="mdesc">${esc(i.description || '')}</p>
+      const fee = !NON_FOOD.includes(i.category) ? '+\u20B115 fee' : 'Available';
+      return `<article class="mcard">${thumb}<div class="mbody"><p class="label mono">NOMADS &middot; ${esc(i.category)}</p><h3>${esc(i.name)}${i.tag ? ` <span class="mtag ${i.tag === 'New' ? 'is-new' : 'is-best'}">${i.tag === 'New' ? 'New!' : esc(i.tag)}</span>` : ''}</h3><p class="mdesc">${esc(i.description || '')}</p>
 <div class="specs"><div><span class="mono">PRICE</span><b>${esc(priceText(i))}</b></div><div><span class="mono">CATEGORY</span><b>${esc(i.category)}</b></div><div><span class="mono">SERVICE</span><b>Dine-in</b></div><div><span class="mono">TAKEOUT</span><b>${fee}</b></div></div>
 <div class="mfoot"><span class="mono">DINE-IN &middot; TAKEOUT</span><a class="order mono" href="contact.html?item=${encodeURIComponent(i.name)}">ORDER</a></div></div></article>`;
     }).join('') : '<p class="mono empty">No items match. Try resetting the filters.</p>';
@@ -103,9 +104,10 @@
     $('q').addEventListener('input', (e) => { st.q = e.target.value.trim().toLowerCase(); renderMenu(); });
     $('sort').addEventListener('change', (e) => { st.sort = e.target.value; renderMenu(); });
     $('photo-only').addEventListener('change', (e) => { st.photo = e.target.checked; renderMenu(); });
+    $('best-only').addEventListener('change', (e) => { st.best = e.target.checked; renderMenu(); });
     $('reset').addEventListener('click', () => {
-      Object.assign(st, { q: '', cats: new Set(), price: 'all', photo: false, sort: 'featured' });
-      $('q').value = ''; $('sort').value = 'featured'; $('photo-only').checked = false;
+      Object.assign(st, { q: '', cats: new Set(), price: 'all', photo: false, best: false, sort: 'featured' });
+      $('q').value = ''; $('sort').value = 'featured'; $('photo-only').checked = false; $('best-only').checked = false;
       renderPanel(); renderMenu();
     });
     renderPanel();

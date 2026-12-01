@@ -1,318 +1,424 @@
 [
   {
-    "id": "classic-cheeseburger",
-    "category": "Burgers",
-    "name": "Classic Cheeseburger",
-    "price": 165,
-    "price_tbd": false,
-    "description": "Beef patty, melted cheese, lettuce, tomato, caramelized onions, pickles, signature sauce. Toasted homemade brioche bun, served with free fries.",
-    "image": "images/menu/classic-cheeseburger.webp"
-  },
-  {
-    "id": "garlic-chicken-burger",
-    "category": "Burgers",
-    "name": "Garlic Chicken Burger",
-    "price": 175,
-    "price_tbd": false,
-    "description": "Crispy chicken fillet topped with garlic and signature sauce, melted cheddar, crisp lettuce, caramelized onions. Toasted homemade brioche bun, served with free fries.",
-    "image": "images/menu/garlic-chicken-burger.webp"
-  },
-  {
-    "id": "chicken-spinach-burger",
-    "category": "Burgers",
-    "name": "Chicken Spinach Burger",
-    "price": 185,
-    "price_tbd": false,
-    "description": "Crispy chicken fillet with signature sauce, melted cheddar, creamy garlic spinach, crisp lettuce. Toasted homemade brioche bun, served with free fries.",
-    "image": "images/menu/chicken-spinach-burger.webp"
-  },
-  {
-    "id": "hot-honey-chicken-burger",
-    "category": "Burgers",
-    "name": "Hot Honey Chicken Burger",
-    "price": 185,
-    "price_tbd": false,
-    "description": "Crispy chicken fillet glazed with hot honey, caramelized onions, lettuce, signature sauce. Toasted homemade brioche bun, served with free fries.",
-    "image": "images/menu/hot-honey-chicken-burger.webp"
-  },
-  {
     "id": "double-cheeseburger",
-    "category": "Burgers",
+    "category": "Burgers & Fries",
     "name": "Double Cheeseburger",
-    "price": 200,
+    "price": 230,
     "price_tbd": false,
-    "description": "Two beef patties with lettuce, caramelized onions, pickles, signature sauce. Toasted homemade brioche bun, served with free fries.",
+    "description": "Comes with free fries & garlic mayo. Two juicy beef patties, caramelized onions, and pickles, finished with our signature sauce, all in a toasted homemade brioche bun.",
+    "tag": "Best Seller",
     "image": "images/menu/double-cheeseburger.webp"
   },
   {
     "id": "bacon-egg-cheeseburger",
-    "category": "Burgers",
+    "category": "Burgers & Fries",
     "name": "Bacon & Egg Cheeseburger",
-    "price": 200,
+    "price": 210,
     "price_tbd": false,
-    "description": "Beef patty, melted cheese, crispy bacon, sunny-side-up egg, lettuce, tomato, onions, pickles. Toasted homemade brioche bun, served with free fries.",
+    "description": "Comes with free fries & garlic mayo. Juicy beef patty, fresh tomato, caramelized onions, pickles, crispy bacon, a sunny side up egg, and our signature sauce, all in a toasted homemade brioche bun.",
+    "tag": "Best Seller",
     "image": "images/menu/bacon-egg-cheeseburger.webp"
   },
   {
-    "id": "flavored-fries",
-    "category": "Munchies & Salads",
-    "name": "Flavored Fries",
-    "price": 60,
+    "id": "chicken-spinach-burger",
+    "category": "Burgers & Fries",
+    "name": "Chicken Spinach Burger",
+    "price": 210,
     "price_tbd": false,
-    "description": "Golden fries with your choice of flavor."
+    "description": "Comes with free fries & garlic mayo. Crispy chicken fillet with our signature sauce, melted cheddar, and creamy garlic spinach, all layered in our toasted homemade brioche bun.",
+    "image": "images/menu/chicken-spinach-burger.webp"
   },
   {
-    "id": "grilled-cheese-sriracha",
-    "category": "Munchies & Salads",
-    "name": "Grilled Cheese Sriracha",
-    "price": 85,
+    "id": "garlic-chicken-burger",
+    "category": "Burgers & Fries",
+    "name": "Garlic Chicken Burger",
+    "price": 190,
     "price_tbd": false,
-    "description": "Toasted grilled cheese sandwich with a sriracha kick."
+    "description": "Comes with free fries & garlic mayo. Crispy chicken fillet topped with our garlic and signature sauce, melted cheddar, and caramelized onions, all in a toasted homemade brioche bun.",
+    "image": "images/menu/garlic-chicken-burger.webp"
   },
   {
-    "id": "mojo-bites",
-    "category": "Munchies & Salads",
-    "name": "Mojo Bites",
-    "price": 85,
+    "id": "hot-honey-chicken-burger",
+    "category": "Burgers & Fries",
+    "name": "Hot Honey Chicken Burger",
+    "price": 190,
     "price_tbd": false,
-    "description": "Crispy seasoned potato bites."
+    "description": "Comes with free fries & garlic mayo. Crispy chicken fillet glazed with hot honey, layered with caramelized onions, and finished with our signature sauce, all in a toasted homemade brioche bun.",
+    "image": "images/menu/hot-honey-chicken-burger.webp"
   },
   {
-    "id": "grilled-cheese-egg",
-    "category": "Munchies & Salads",
-    "name": "Grilled Cheese & Egg",
-    "price": 89,
+    "id": "classic-cheeseburger",
+    "category": "Burgers & Fries",
+    "name": "Classic Cheeseburger",
+    "price": 185,
     "price_tbd": false,
-    "description": "Toasted bread layered with melted cheese and fluffy egg.",
-    "image": "images/menu/grilled-cheese-egg.webp"
+    "description": "Comes with free fries & garlic mayo. Juicy beef patty topped with melted cheese, fresh tomato, caramelized onions, pickles, and our signature sauce, all in a toasted homemade brioche bun.",
+    "tag": "Best Seller",
+    "image": "images/menu/classic-cheeseburger.webp"
   },
   {
-    "id": "double-cheese-tuna",
-    "category": "Munchies & Salads",
-    "name": "Double-Cheese Tuna",
-    "price": 99,
+    "id": "honey-glazed-chicken-wings",
+    "category": "Rice Meals",
+    "name": "Honey Glazed Chicken Wings",
+    "price": 150,
     "price_tbd": false,
-    "description": "Tuna and double cheese in a toasted sandwich."
+    "description": "Chicken thighs coated in our sweet honey glaze. Served with homemade garlic sauce, java rice, corn, and a sprinkle of sesame seeds. Choose your topping: Snow Cheese, Garlic Parmesan, or Salted Egg.",
+    "tag": "Best Seller"
   },
   {
-    "id": "ham-cheese-egg",
-    "category": "Munchies & Salads",
-    "name": "Ham & Cheese w/ Egg",
-    "price": 99,
-    "price_tbd": false,
-    "description": "Ham, cheese and egg in a toasted sandwich."
-  },
-  {
-    "id": "chicken-fingers",
-    "category": "Munchies & Salads",
-    "name": "Chicken Fingers",
-    "price": 99,
-    "price_tbd": false,
-    "description": "Crispy fried chicken strips."
-  },
-  {
-    "id": "meaty-nachos",
-    "category": "Munchies & Salads",
-    "name": "Meaty Nachos",
-    "price": 115,
-    "price_tbd": false,
-    "description": "Crunchy nachos topped with meat and cheese."
-  },
-  {
-    "id": "chic-n-fries",
-    "category": "Munchies & Salads",
-    "name": "Chic N' Fries Platter",
-    "price": 120,
-    "price_tbd": false,
-    "description": "Crispy chicken bites served over seasoned fries."
-  },
-  {
-    "id": "papas-chicken-salad",
-    "category": "Munchies & Salads",
-    "name": "Papa's Chicken Salad",
+    "id": "chicken-tonkatsu",
+    "category": "Rice Meals",
+    "name": "Chicken Tonkatsu",
     "price": 135,
     "price_tbd": false,
-    "description": "Fresh salad topped with chicken."
+    "description": "Tender chicken topped with Japanese Tonkatsu sauce, served with java rice, mixed veggies, and sesame seeds."
   },
   {
-    "id": "nachofries-overload",
-    "category": "Munchies & Salads",
-    "name": "Nachofries Overload",
-    "price": 140,
+    "id": "honey-garlic-pork",
+    "category": "Rice Meals",
+    "name": "Honey Garlic Pork",
+    "price": 135,
     "price_tbd": false,
-    "description": "Crunchy nachos and golden fries loaded with savory toppings and cheese sauce.",
-    "image": "images/menu/nachofries-overload.webp"
+    "description": "Pork glazed in honey garlic sauce, served with java rice, corn, and sesame seeds.",
+    "tag": "Best Seller"
   },
   {
-    "id": "mixed-seafood-salad",
-    "category": "Munchies & Salads",
-    "name": "Mixed Seafood Salad",
-    "price": 160,
+    "id": "nasi-goreng",
+    "category": "Rice Meals",
+    "name": "Nasi Goreng",
+    "price": 135,
     "price_tbd": false,
-    "description": "Fresh salad with mixed seafood."
-  },
-  {
-    "id": "cheesy-tuna-toastie",
-    "category": "Waffles & Mains",
-    "name": "Cheesy Tuna Toastie",
-    "price": 99,
-    "price_tbd": false,
-    "description": "From the Waffle Series: a cheesy tuna toastie."
-  },
-  {
-    "id": "nuts-ramen",
-    "category": "Waffles & Mains",
-    "name": "Nuts Ramen",
-    "price": null,
-    "price_tbd": true,
-    "description": "Rich, savory house ramen bowl topped with egg and greens."
-  },
-  {
-    "id": "fish-and-chips",
-    "category": "Waffles & Mains",
-    "name": "Fish & Chips",
-    "price": null,
-    "price_tbd": true,
-    "description": "Ask the counter for today's price and options."
-  },
-  {
-    "id": "rice-meals",
-    "category": "Waffles & Mains",
-    "name": "Rice Meals",
-    "price": null,
-    "price_tbd": true,
-    "description": "Ask the counter for today's price and options."
-  },
-  {
-    "id": "wraps",
-    "category": "Waffles & Mains",
-    "name": "Wraps",
-    "price": null,
-    "price_tbd": true,
-    "description": "Ask the counter for today's price and options."
-  },
-  {
-    "id": "quesadillas",
-    "category": "Waffles & Mains",
-    "name": "Quesadillas",
-    "price": null,
-    "price_tbd": true,
-    "description": "Ask the counter for today's price and options."
+    "description": "Javanese-style fried rice, meat, egg, mixed veggies, and Indonesian sauce. Available in spicy or non-spicy."
   },
   {
     "id": "hungarian-sausage",
-    "category": "Waffles & Mains",
+    "category": "Rice Meals",
     "name": "Hungarian Sausage",
-    "price": null,
-    "price_tbd": true,
-    "description": "Ask the counter for today's price and options."
-  },
-  {
-    "id": "nomads-classic-latte",
-    "category": "Coffee & Drinks",
-    "name": "Nomads Classic Latte",
-    "price": 80,
+    "price": 145,
     "price_tbd": false,
-    "description": "Hot espresso latte, the house classic.",
-    "image": "images/menu/nomads-classic-latte.webp"
+    "description": "Homemade Hungarian Sausage served with java rice, egg, and with choice of gravy or BBQ sauce."
   },
   {
-    "id": "salted-caramel-latte",
-    "category": "Coffee & Drinks",
-    "name": "Salted Caramel Latte",
-    "price": 85,
+    "id": "cheesy-bacon",
+    "category": "Rice Meals",
+    "name": "Cheesy Bacon",
+    "price": 140,
     "price_tbd": false,
-    "description": "Hot latte with salted caramel.",
-    "image": "images/menu/salted-caramel-latte.webp"
+    "description": "Crispy bacon topped with our signature cheese sauce, served with java rice, corn, and egg.",
+    "tag": "Best Seller"
   },
   {
-    "id": "ube-cream",
-    "category": "Coffee & Drinks",
-    "name": "Ube Cream",
-    "price": 80,
+    "id": "beef-garlic-mushroom-steak",
+    "category": "Rice Meals",
+    "name": "Beef Garlic Mushroom Steak",
+    "price": 135,
     "price_tbd": false,
-    "description": "Iced milk-based purple yam signature drink. Espresso and oat milk add-ons available.",
-    "image": "images/menu/ube-cream.webp"
+    "description": "Served with java rice and our 100% homemade beef patty, topped with our special mushroom gravy sauce."
   },
   {
-    "id": "dulce-de-leche-iced-coffee",
-    "category": "Coffee & Drinks",
-    "name": "Dulce de Leche Iced Coffee",
-    "price": "₱80–₱140",
-    "price_tbd": false,
-    "description": "Iced coffee with dulce de leche. Oat milk and espresso add-ons available.",
-    "image": "images/menu/dulce-de-leche-iced-coffee.webp"
-  },
-  {
-    "id": "spanish-latte",
-    "category": "Coffee & Drinks",
-    "name": "Spanish Latte",
-    "price": "₱80–₱140",
-    "price_tbd": false,
-    "description": "Sweet, creamy espresso latte. Oat milk and espresso add-ons available.",
-    "image": "images/menu/spanish-latte.webp"
-  },
-  {
-    "id": "blueberries-cream-frappe",
-    "category": "Coffee & Drinks",
-    "name": "Blueberries & Cream Frappé",
-    "price": 125,
-    "price_tbd": false,
-    "description": "Blended creamy blueberry ice drink topped with whipped cream.",
-    "image": "images/menu/blueberries-cream-frappe.webp"
-  },
-  {
-    "id": "strawberries-cream-frappe",
-    "category": "Coffee & Drinks",
-    "name": "Strawberries & Cream Frappé",
-    "price": 125,
-    "price_tbd": false,
-    "description": "Blended sweet strawberry cream frappé topped with whipped cream.",
-    "image": "images/menu/strawberries-cream-frappe.webp"
-  },
-  {
-    "id": "bappy-cloud-cake",
-    "category": "Pastries & Desserts",
-    "name": "Bappy Co. Cloud Cake (Bolo Nuvem)",
+    "id": "shawarma-rice",
+    "category": "Rice Meals",
+    "name": "Shawarma Rice",
     "price": 150,
     "price_tbd": false,
-    "description": "Soft, airy cloud cake slice by @itsbappyco.",
-    "image": "images/menu/bappy-cloud-cake.webp"
+    "description": "Served with lots of meat, egg, and mixed veggies topped with shawarma sauces. Available in spicy or non-spicy.",
+    "tag": "Best Seller"
   },
   {
-    "id": "carrot-cake-cheesecake",
-    "category": "Pastries & Desserts",
-    "name": "Carrot Cake Cheesecake",
-    "price": null,
-    "price_tbd": true,
-    "description": "By Bappy Co. Ask the counter for today's price and options.",
-    "image": "images/menu/carrot-cake-cheesecake.webp"
+    "id": "honey-buttered-chicken",
+    "category": "Rice Meals",
+    "name": "Honey Buttered Chicken",
+    "price": 140,
+    "price_tbd": false,
+    "description": "Chicken glazed with our homemade honey butter, served with java rice, corn, and sesame seeds. Available in spicy or non-spicy.",
+    "tag": "Best Seller"
   },
   {
-    "id": "dreamy-chocolate-cake",
-    "category": "Pastries & Desserts",
-    "name": "Dreamy Chocolate Cake (DCC)",
-    "price": null,
-    "price_tbd": true,
-    "description": "Rich, moist dark chocolate layered cake.",
-    "image": "images/menu/dreamy-chocolate-cake.webp"
+    "id": "glazed-spam",
+    "category": "Rice Meals",
+    "name": "Glazed Spam",
+    "price": 120,
+    "price_tbd": false,
+    "description": "Sweet soy-glazed Spam served with java rice, corn, and egg.",
+    "tag": "Best Seller"
   },
   {
-    "id": "tiramisu",
-    "category": "Pastries & Desserts",
-    "name": "Tiramisu",
-    "price": null,
-    "price_tbd": true,
-    "description": "Ask the counter for today's price and options.",
-    "image": "images/menu/tiramisu.webp"
+    "id": "creamy-beef-tapa-mushroom",
+    "category": "Rice Meals",
+    "name": "Creamy Beef Tapa & Mushroom",
+    "price": 140,
+    "price_tbd": false,
+    "description": "Seasoned beef tapa and mushrooms finished in a rich, creamy sauce, served with sweet corn.",
+    "tag": "New"
   },
   {
-    "id": "midnight-cookies",
-    "category": "Pastries & Desserts",
-    "name": "Midnight Cookies",
-    "price": null,
-    "price_tbd": true,
-    "description": "Ask the counter for today's price and options.",
-    "image": "images/menu/midnight-cookies.webp"
+    "id": "breakfast-wrap",
+    "category": "Wraps",
+    "name": "Breakfast Wrap",
+    "price": 160,
+    "price_tbd": false,
+    "description": "A savory wrap with our signature BBQ sauce, egg, ham, pork topping, mixed cheese, lettuce, and tomato."
+  },
+  {
+    "id": "bacon-spam-nori",
+    "category": "Wraps",
+    "name": "Bacon/Spam Nori",
+    "price": 160,
+    "price_tbd": false,
+    "description": "A savory wrap with our signature BBQ sauce, corn kernels, egg, crispy bacon, glazed spam, seaweeds, and mixed shredded cheese.",
+    "tag": "Best Seller"
+  },
+  {
+    "id": "chic-n-fries-wrap",
+    "category": "Wraps",
+    "name": "Chic N' Fries Wrap",
+    "price": 160,
+    "price_tbd": false,
+    "description": "Tender marinated chicken with fries, cheese sauce, signature homemade BBQ sauce, and a drizzle of garlic sauce.",
+    "tag": "Best Seller"
+  },
+  {
+    "id": "chicken-katsu",
+    "category": "Wraps",
+    "name": "Chicken Katsu",
+    "price": 160,
+    "price_tbd": false,
+    "description": "Tender marinated chicken, lettuce, corn kernels, cheese sauce, and drizzled with tonkatsu sauce.",
+    "tag": "Best Seller"
+  },
+  {
+    "id": "classic-tuna",
+    "category": "Wraps",
+    "name": "Classic Tuna",
+    "price": 160,
+    "price_tbd": false,
+    "description": "Cream cheese, fresh lettuce, white onion, tuna spread, mixed shredded cheese, and garlic sauce."
+  },
+  {
+    "id": "creamy-garlic-spinach",
+    "category": "Quesadillas & Fries",
+    "name": "Creamy Garlic Spinach",
+    "price": 150,
+    "price_tbd": false,
+    "description": "Creamed spinach with three types of cheese, served with garlic sauce and fries."
+  },
+  {
+    "id": "meaty-cheesy-bbq",
+    "category": "Quesadillas & Fries",
+    "name": "Meaty Cheesy BBQ",
+    "price": 150,
+    "price_tbd": false,
+    "description": "Seasoned ground pork, three cheeses, and our signature BBQ sauce, served with fries.",
+    "tag": "Best Seller"
+  },
+  {
+    "id": "tuna-nori",
+    "category": "Quesadillas & Fries",
+    "name": "Tuna Nori",
+    "price": 150,
+    "price_tbd": false,
+    "description": "Filled with two types of cheese, tuna, and seaweeds, served with garlic sauce and fries."
+  },
+  {
+    "id": "chicken-fajitas",
+    "category": "Quesadillas & Fries",
+    "name": "Chicken Fajitas",
+    "price": 165,
+    "price_tbd": false,
+    "description": "Pan-seared chicken fajitas wrap: pan-seared chicken with bell peppers, onions, and cheese, served with garlic sauce and fries.",
+    "tag": "Best Seller"
+  },
+  {
+    "id": "tres-quesos",
+    "category": "Quesadillas & Fries",
+    "name": "Tres Quesos",
+    "price": 140,
+    "price_tbd": false,
+    "description": "Three types of cheese, served with garlic sauce and fries.",
+    "tag": "Best Seller"
+  },
+  {
+    "id": "grilled-cheese-egg",
+    "category": "Sandwiches",
+    "name": "Grilled Cheese & Egg",
+    "price": 135,
+    "price_tbd": false,
+    "description": "Served on our homemade bread with fries and mayo.",
+    "image": "images/menu/grilled-cheese-egg.webp"
+  },
+  {
+    "id": "ham-cheese-egg",
+    "category": "Sandwiches",
+    "name": "Ham & Egg Cheese",
+    "price": 135,
+    "price_tbd": false,
+    "description": "Served on our homemade bread with fries and mayo.",
+    "tag": "Best Seller"
+  },
+  {
+    "id": "double-cheese-tuna",
+    "category": "Sandwiches",
+    "name": "Double-Cheese Tuna",
+    "price": 135,
+    "price_tbd": false,
+    "description": "Served on our homemade bread with fries and mayo.",
+    "tag": "Best Seller"
+  },
+  {
+    "id": "grilled-cheese",
+    "category": "Sandwiches",
+    "name": "Grilled Cheese",
+    "price": 135,
+    "price_tbd": false,
+    "description": "3 types of cheese on our homemade bread, served with fries and chili honey.",
+    "tag": "New"
+  },
+  {
+    "id": "chorizo-cheese-melt",
+    "category": "Sandwiches",
+    "name": "Chorizo Cheese Melt",
+    "price": 145,
+    "price_tbd": false,
+    "description": "Served on our homemade bread with fries and mayo.",
+    "tag": "New"
+  },
+  {
+    "id": "aligaisen-seafood",
+    "category": "Ramens",
+    "name": "Aligaisen (Seafood)",
+    "price": 220,
+    "price_tbd": false,
+    "description": "Aligue-based broth with noodles, egg, and toppings, loaded with shrimp and squid rings for bold seafood flavor. Spiciness can be adjusted on request.",
+    "tag": "Best Seller"
+  },
+  {
+    "id": "nutsu-peanut-satay",
+    "category": "Ramens",
+    "name": "Nutsu (Peanut Satay)",
+    "price": 210,
+    "price_tbd": false,
+    "description": "Creamy peanut broth with noodles, egg, and toppings finished with honey garlic pork for sweet-savory fusion. Spiciness can be adjusted on request.",
+    "tag": "Best Seller"
+  },
+  {
+    "id": "teiban-classic",
+    "category": "Ramens",
+    "name": "Teiban (Classic)",
+    "price": 185,
+    "price_tbd": false,
+    "description": "Rich house broth with noodles, egg, and fixings, topped with glazed spam for that Filipino comfort twist. Spiciness can be adjusted on request."
+  },
+  {
+    "id": "fish-and-chips",
+    "category": "Seafood Platters",
+    "name": "Fish N' Chips",
+    "price": 185,
+    "price_tbd": false,
+    "description": "Crispy battered fish with golden fries, served with our signature Harbor Sauce."
+  },
+  {
+    "id": "fritto-misto",
+    "category": "Seafood Platters",
+    "name": "Fritto Misto",
+    "price": 200,
+    "price_tbd": false,
+    "description": "A crispy mix of squid calamari and shrimp tempura, made with our signature batter for that perfect golden crunch, served with our signature Harbor Sauce.",
+    "tag": "Best Seller"
+  },
+  {
+    "id": "flavored-fries",
+    "category": "Munchies",
+    "name": "Flavored Fries",
+    "price": 80,
+    "price_tbd": false,
+    "description": "Choice of flavors: Cheese, BBQ, Sour Cream, with free mayo dip."
+  },
+  {
+    "id": "chicken-skin-nachos",
+    "category": "Munchies",
+    "name": "Chicken Skin Nachos",
+    "price": 160,
+    "price_tbd": false,
+    "description": "Crispy chicken skin, savory mixed meat, fresh cucumber, tomatoes, and shallots, topped with our homemade garlic and cheese sauce.",
+    "tag": "New"
+  },
+  {
+    "id": "nachos",
+    "category": "Munchies",
+    "name": "Nachos",
+    "price": 130,
+    "price_tbd": false,
+    "description": "Served with lots of meaty pork and mixed veggies topped with 3 signature sauces."
+  },
+  {
+    "id": "nachofries-overload",
+    "category": "Munchies",
+    "name": "Nacho-Fries Overload",
+    "price": 185,
+    "price_tbd": false,
+    "description": "Served with lots of meaty pork and fries topped with 3 special sauces.",
+    "tag": "Best Seller",
+    "image": "images/menu/nachofries-overload.webp"
+  },
+  {
+    "id": "fries-overload",
+    "category": "Munchies",
+    "name": "Fries Overload",
+    "price": 120,
+    "price_tbd": false,
+    "description": "French fries served with beef and topped with our signature sauce.",
+    "tag": "Best Seller"
+  },
+  {
+    "id": "chic-n-fries-platter",
+    "category": "Munchies",
+    "name": "Chic N' Fries Platter",
+    "price": 155,
+    "price_tbd": false,
+    "description": "Honey glazed chicken partnered with fries that are glazed the same way for that sweet, sticky crunch in every bite. Finish it with your pick: Snow Cheese, Garlic Parmesan, or Salted Egg.",
+    "tag": "Best Seller"
+  },
+  {
+    "id": "mojo-bites",
+    "category": "Munchies",
+    "name": "Mojo Bites",
+    "price": 125,
+    "price_tbd": false,
+    "description": "Crispy potato mojos with our homemade garlic sauce dip."
+  },
+  {
+    "id": "chicken-fingers",
+    "category": "Munchies",
+    "name": "Chicken Fingers",
+    "price": 110,
+    "price_tbd": false,
+    "description": "Tender deep-fried chicken served with garlic sauce."
+  },
+  {
+    "id": "maple-bacon-fries",
+    "category": "Munchies",
+    "name": "Maple Bacon Fries",
+    "price": 135,
+    "price_tbd": false,
+    "description": "Crispy fries loaded with smoky, savory goodness and finished with a rich maple glaze. A perfect mix of sweet, salty, and umami in every bite.",
+    "tag": "New"
+  },
+  {
+    "id": "papas-chicken-salad",
+    "category": "Salads",
+    "name": "Papa's Chicken Salad",
+    "price": 150,
+    "price_tbd": false,
+    "description": "Juicy chicken, crisp greens, and fresh veggies with a creamy dressing, all from Papa's ingredients.",
+    "tag": "Best Seller"
+  },
+  {
+    "id": "seafood-kani-salad",
+    "category": "Salads",
+    "name": "Seafood Kani Salad",
+    "price": 180,
+    "price_tbd": false,
+    "description": "Sweet crab meat, tender shrimp, soft squid, and juicy ripe mangoes tossed with crisp greens and fresh veggies.",
+    "tag": "New"
   }
 ]
