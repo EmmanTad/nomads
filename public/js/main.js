@@ -73,7 +73,7 @@
       const fee = !NON_FOOD.includes(i.category) ? '+\u20B115 fee' : 'Available';
       return `<article class="mcard">${thumb}<div class="mbody"><p class="label mono">NOMADS &middot; ${esc(i.category)}</p><h3>${esc(i.name)}${i.tag ? ` <span class="mtag ${i.tag === 'New' ? 'is-new' : 'is-best'}">${i.tag === 'New' ? 'New!' : esc(i.tag)}</span>` : ''}</h3><p class="mdesc">${esc(i.description || '')}</p>
 <div class="specs"><div><span class="mono">PRICE</span><b>${esc(priceText(i))}</b></div><div><span class="mono">CATEGORY</span><b>${esc(i.category)}</b></div><div><span class="mono">SERVICE</span><b>Dine-in</b></div><div><span class="mono">TAKEOUT</span><b>${fee}</b></div></div>
-<div class="mfoot"><span class="mono">DINE-IN &middot; TAKEOUT</span><a class="order mono" href="contact.html?item=${encodeURIComponent(i.name)}">ORDER</a></div></div></article>`;
+<div class="mfoot"><span class="mono">DINE-IN &middot; TAKEOUT</span><a class="order mono" href="contact.html?mode=dinein&item=${encodeURIComponent(i.id)}">ORDER</a></div></div></article>`;
     }).join('') : '<p class="mono empty">No items match. Try resetting the filters.</p>';
   }
 
@@ -118,11 +118,6 @@
     const form = document.getElementById('inquiry-form');
     const btn = document.getElementById('submit-btn');
     const msg = document.getElementById('form-msg');
-    const want = new URLSearchParams(location.search).get('item');
-    if (want) {
-      document.getElementById('f-details').value = "I'd like to order: " + want;
-      document.getElementById('f-type').value = 'Pre-Order';
-    }
     const show = (cls, text) => { msg.className = 'form-msg mono ' + cls; msg.textContent = text; };
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
@@ -149,6 +144,159 @@
     });
   }
 
+
+  const peso = (n) => '\u20B1' + n.toLocaleString('en-PH');
+  const PAY = {
+    gcash: { label: 'GCash', qr: 'images/payment/gcash-qr.svg' },
+    bank: { label: 'Bank transfer', qr: 'images/payment/bank-qr.svg' },
+    counter: { label: 'Pay at the counter' }
+  };
+
+  function initTabs() {
+    const tabs = [...document.querySelectorAll('.mode-tab')];
+    if (!tabs.length) return;
+    const set = (mode) => {
+      tabs.forEach((t) => {
+        const on = t.dataset.mode === mode;
+        t.setAttribute('aria-selected', on);
+        document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+      });
+    };
+    tabs.forEach((t) => t.addEventListener('click', () => set(t.dataset.mode)));
+    const q = new URLSearchParams(location.search);
+    set(q.get('mode') === 'dinein' || q.get('item') ? 'dinein' : 'inquiry');
+  }
+
+  async function initDineIn() {
+    const form = $('dinein-form');
+    const list = $('d-items');
+    const msg = $('d-msg');
+    const btn = $('d-submit');
+    const sel = $('d-table');
+    for (let n = 1; n <= 30; n++) sel.insertAdjacentHTML('beforeend', `<option value="${n}">Table ${n}</option>`);
+    const cart = new Map(); // id -> qty
+    let items = [];
+    try {
+      const r = await fetch('data/menu.json');
+      if (!r.ok) throw new Error('menu');
+      items = (await r.json()).filter((i) => typeof i.price === 'number');
+    } catch (e) {
+      list.innerHTML = '<p class="mono small m-3">Menu could not load. Refresh the page to try again.</p>';
+      return;
+    }
+    const byId = new Map(items.map((i) => [i.id, i]));
+    const cats = [...new Set(items.map((i) => i.category))];
+
+    list.innerHTML = cats.map((c) => `<div class="pk-cat" data-cat><h4 class="mono">${esc(c)}</h4>${items.filter((i) => i.category === c).map((i) => `<div class="pk-row" data-id="${esc(i.id)}" data-name="${esc((i.name + ' ' + c).toLowerCase())}"><label class="chk"><input type="checkbox" value="${esc(i.id)}"><i></i><span>${esc(i.name)}</span><em class="mono">${peso(i.price)}</em></label><div class="qty" hidden><button type="button" data-d="-1" aria-label="Less ${esc(i.name)}">&minus;</button><output>1</output><button type="button" data-d="1" aria-label="More ${esc(i.name)}">+</button></div></div>`).join('')}</div>`).join('');
+
+    function refresh() {
+      let total = 0;
+      const lines = [];
+      cart.forEach((qty, id) => {
+        const it = byId.get(id);
+        total += it.price * qty;
+        lines.push(`<li><span>${qty} &times; ${esc(it.name)}</span><b>${peso(it.price * qty)}</b></li>`);
+      });
+      $('d-lines').innerHTML = lines.length ? lines.join('') : '<li class="empty mono">No items yet.</li>';
+      $('d-total').textContent = peso(total);
+      list.querySelectorAll('.pk-row').forEach((row) => {
+        const q = cart.get(row.dataset.id);
+        row.querySelector('input').checked = !!q;
+        row.querySelector('.qty').hidden = !q;
+        if (q) row.querySelector('output').textContent = q;
+      });
+      showQr();
+      return total;
+    }
+
+    list.addEventListener('change', (e) => {
+      if (e.target.type !== 'checkbox') return;
+      e.target.checked ? cart.set(e.target.value, 1) : cart.delete(e.target.value);
+      refresh();
+    });
+    list.addEventListener('click', (e) => {
+      const b = e.target.closest('.qty button');
+      if (!b) return;
+      const id = b.closest('.pk-row').dataset.id;
+      const next = Math.min(20, (cart.get(id) || 1) + parseInt(b.dataset.d, 10));
+      next < 1 ? cart.delete(id) : cart.set(id, next);
+      refresh();
+    });
+    $('d-search').addEventListener('input', (e) => {
+      const q = e.target.value.trim().toLowerCase();
+      list.querySelectorAll('.pk-row').forEach((r) => { r.hidden = !!q && !r.dataset.name.includes(q); });
+      list.querySelectorAll('[data-cat]').forEach((c) => { c.hidden = ![...c.querySelectorAll('.pk-row')].some((r) => !r.hidden); });
+    });
+
+    const method = () => form.querySelector('input[name="payment"]:checked').value;
+    function showQr() {
+      const m = method();
+      const box = $('qr-box');
+      if (!PAY[m].qr) { box.hidden = true; return; }
+      let total = 0; cart.forEach((q, id) => { total += byId.get(id).price * q; });
+      $('qr-img').src = PAY[m].qr;
+      $('qr-img').alt = PAY[m].label + ' QR code';
+      $('qr-cap').textContent = 'Scan to pay with ' + PAY[m].label + (total ? ' \u2022 Amount: ' + peso(total) : '') + '. Show your payment screen to staff.';
+      box.hidden = false;
+    }
+    form.querySelectorAll('input[name="payment"]').forEach((r) => r.addEventListener('change', showQr));
+
+    const show = (cls, text) => { msg.className = 'form-msg mono ' + cls; msg.textContent = text; };
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const name = $('d-name').value.trim();
+      if (name.length < 2) return show('err', 'Enter your full name.');
+      if (!sel.value) return show('err', 'Choose your table number.');
+      if (!cart.size) return show('err', 'Pick at least one item.');
+      btn.disabled = true;
+      const label = btn.textContent;
+      btn.textContent = 'Placing order…';
+      msg.className = 'form-msg mono';
+      try {
+        const r = await fetch('/api/order', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name, table: Number(sel.value), payment: method(), items: [...cart].map(([id, qty]) => ({ id, qty })) })
+        });
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok || !j.ok) throw new Error((j.errors || ['Something went wrong. Try again.']).join(' '));
+        showReceipt(j, name);
+        form.reset();
+        cart.clear();
+        refresh();
+      } catch (err) {
+        show('err', err.message || 'Could not send. Check your connection and try again.');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = label;
+      }
+    });
+
+    function showReceipt(o, name) {
+      const p = PAY[o.payment];
+      const qr = p.qr ? `<div class="qr-box"><img src="${p.qr}" alt="${esc(p.label)} QR code" width="200" height="200"><p class="mono small mb-0">Scan to pay ${peso(o.total)} with ${esc(p.label)}. Put <b>${esc(o.orderId)}</b> in the notes if you can, then show your payment screen to staff.</p></div>` : '<p class="mono small">Please pay at the counter and give staff your order ID.</p>';
+      const r = $('receipt');
+      r.innerHTML = `<p class="mono small mb-1">ORDER RECEIVED</p><div class="oid" id="oid">${esc(o.orderId)}</div><p class="mono small">Keep this ID. Show it to our staff.</p>
+<ul class="sum-lines"><li><span>Name</span><b>${esc(name)}</b></li><li><span>Table</span><b>${esc(o.table)}</b></li>${o.items.map((i) => `<li><span>${i.qty} &times; ${esc(i.name)}</span><b>${peso(i.subtotal)}</b></li>`).join('')}</ul>
+<div class="sum-total"><span class="mono">TOTAL</span><b>${peso(o.total)}</b></div><p class="mono small">Payment: ${esc(p.label)}</p>${qr}
+<button type="button" class="btn btn-brut mt-3" id="new-order">New order</button>`;
+      form.hidden = true;
+      r.hidden = false;
+      r.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      $('new-order').addEventListener('click', () => { r.hidden = true; form.hidden = false; msg.className = 'form-msg mono'; });
+    }
+
+    const want = new URLSearchParams(location.search).get('item');
+    if (want && byId.has(want)) {
+      cart.set(want, 1);
+      refresh();
+      const row = list.querySelector(`.pk-row[data-id="${CSS.escape(want)}"]`);
+      if (row) list.scrollTop = Math.max(0, row.offsetTop - list.offsetTop - 8);
+    } else {
+      refresh();
+    }
+  }
+
   const yr = document.getElementById('yr'); if (yr) yr.textContent = new Date().getFullYear();
   (function () {
     const l = document.getElementById('nh-logo');
@@ -163,4 +311,5 @@
   setInterval(updateStatus, 30000);
   if (document.getElementById('menu-grid')) loadMenu();
   if (document.getElementById('inquiry-form')) initForm();
+  if (document.getElementById('dinein-form')) { initTabs(); initDineIn(); }
 })();
